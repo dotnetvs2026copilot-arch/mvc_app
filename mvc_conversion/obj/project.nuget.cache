@@ -1,0 +1,213 @@
+{
+  "version": 2,
+  "dgSpecHash": "hBLlIBqEU0k=",
+  "success": true,
+  "projectFilePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\newdream\\.nuget\\packages\\antlr\\3.4.1.9004\\antlr.3.4.1.9004.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\bootstrap\\3.0.0\\bootstrap.3.0.0.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\entityframework\\6.1.3\\entityframework.6.1.3.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\jquery\\1.10.2\\jquery.1.10.2.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\jquery.validation\\1.11.1\\jquery.validation.1.11.1.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\microsoft.aspnet.mvc\\5.2.3\\microsoft.aspnet.mvc.5.2.3.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\microsoft.aspnet.razor\\3.2.3\\microsoft.aspnet.razor.3.2.3.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\microsoft.aspnet.webpages\\3.2.3\\microsoft.aspnet.webpages.3.2.3.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\microsoft.jquery.unobtrusive.validation\\3.2.3\\microsoft.jquery.unobtrusive.validation.3.2.3.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\microsoft.owin\\3.0.1\\microsoft.owin.3.0.1.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\microsoft.owin.security\\3.0.1\\microsoft.owin.security.3.0.1.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\microsoft.owin.security.facebook\\3.0.1\\microsoft.owin.security.facebook.3.0.1.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\microsoft.owin.security.google\\3.0.1\\microsoft.owin.security.google.3.0.1.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\microsoft.owin.security.microsoftaccount\\3.0.1\\microsoft.owin.security.microsoftaccount.3.0.1.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\microsoft.owin.security.twitter\\3.0.1\\microsoft.owin.security.twitter.3.0.1.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\microsoft.web.infrastructure\\1.0.0\\microsoft.web.infrastructure.1.0.0.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\modernizr\\2.6.2\\modernizr.2.6.2.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\newtonsoft.json\\6.0.4\\newtonsoft.json.6.0.4.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\owin\\1.0.0\\owin.1.0.0.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\respond\\1.2.0\\respond.1.2.0.nupkg.sha512",
+    "C:\\Users\\newdream\\.nuget\\packages\\webgrease\\1.5.2\\webgrease.1.5.2.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'bootstrap' 3.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-3mgp-fx93-9xv5",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "bootstrap",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'bootstrap' 3.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-3wqf-4x89-9g79",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "bootstrap",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'bootstrap' 3.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-4p24-vmcr-4gqj",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "bootstrap",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'bootstrap' 3.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-7mvr-5x2g-wfc8",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "bootstrap",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'bootstrap' 3.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-9v3m-8fp8-mj99",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "bootstrap",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'bootstrap' 3.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-ph58-4vrj-w6hr",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "bootstrap",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'jQuery' 1.10.2 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-6c3j-c64m-qhgq",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "jQuery",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'jQuery' 1.10.2 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-gxr4-xjj5-5px2",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "jQuery",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'jQuery' 1.10.2 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-jpcq-cgw6-v4j6",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "jQuery",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'jQuery' 1.10.2 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-rmxg-73gg-4p98",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "jQuery",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'jQuery.Validation' 1.11.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-jxwx-85vp-gvwm",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "jQuery.Validation",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.Owin' 3.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-3rq8-h3gj-r5c6",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "Microsoft.Owin",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.Owin' 3.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-hxrm-9w7p-39cc",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "Microsoft.Owin",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Newtonsoft.Json' 6.0.4 has a known high severity vulnerability, https://github.com/advisories/GHSA-5crp-9r3c-p9vr",
+      "projectPath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Projects\\NC_MitigationGrantsManagementSystem\\app\\mvc_conversion\\mvc_conversion\\mvc_conversion.csproj",
+      "libraryId": "Newtonsoft.Json",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.8",
+        ".NETFramework,Version=v4.8/win-x86"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Projects\NC_MitigationGrantsManagementSystem\app\mvc_conversion\mvc_conversion\obj\Debug\net10.0\mvc_conversion.csproj.AssemblyReference.cache
+C:\Projects\NC_MitigationGrantsManagementSystem\app\mvc_conversion\mvc_conversion\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Projects\NC_MitigationGrantsManagementSystem\app\mvc_conversion\mvc_conversion\obj\Debug\net10.0\mvc_conversion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\NC_MitigationGrantsManagementSystem\app\mvc_conversion\mvc_conversion\obj\Debug\net10.0\mvc_conversion.csproj.CoreCompileInputs.cache
+C:\Projects\NC_MitigationGrantsManagementSystem\app\mvc_conversion\mvc_conversion\obj\Debug\net10.0\mvc_conversion.MvcApplicationPartsAssemblyInfo.cache
+C:\Projects\NC_MitigationGrantsManagementSystem\app\mvc_conversion\mvc_conversion\obj\Debug\net10.0\mvc_conversion.RazorAssemblyInfo.cache
+C:\Projects\NC_MitigationGrantsManagementSystem\app\mvc_conversion\mvc_conversion\obj\Debug\net10.0\mvc_conversion.RazorAssemblyInfo.cs

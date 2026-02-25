@@ -1,0 +1,5 @@
+C:\Projects\NC_MitigationGrantsManagementSystem\app\mvc_conversion\mvc_conversion\obj\Debug\net48\mvc_conversion.csproj.AssemblyReference.cache
+C:\Projects\NC_MitigationGrantsManagementSystem\app\mvc_conversion\mvc_conversion\obj\Debug\net48\mvc_conversion.csproj.SuggestedBindingRedirects.cache
+C:\Projects\NC_MitigationGrantsManagementSystem\app\mvc_conversion\mvc_conversion\obj\Debug\net48\mvc_conversion.exe.config
+C:\Projects\NC_MitigationGrantsManagementSystem\app\mvc_conversion\mvc_conversion\obj\Debug\net48\mvc_conversion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\NC_MitigationGrantsManagementSystem\app\mvc_conversion\mvc_conversion\obj\Debug\net48\mvc_conversion.csproj.CoreCompileInputs.cache
